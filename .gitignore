@@ -1,0 +1,6 @@
+.venv-mlx/
+__pycache__/
+*.py[cod]
+logs/
+server.log
+.DS_Store
